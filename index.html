@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Huynh Tri Luan — Data Analyst specialising in e-commerce, product and funnel analytics.">
+<meta name="theme-color" content="#090d15">
+<title>Huynh Tri Luan — Data Analyst</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: first-person, direct, outcome-focused; a practitioner speaking to hiring managers.
+   IDEA: an analyst's case file — who I am, my journey, the cases, a working demo.
+   PICTURE: the live funnel demo and the featured conversion chart.
+   COLOUR and TYPE: deep navy ground, mint accent, coral for warnings; Archivo + IBM Plex.
+   LAYOUT: hero with stats, about, journey timeline, numbered case cards, live demo, method, toolkit, contact. */
+:root{--bg:#090d15;--panel:#111827;--line:#243044;--text:#e9eef7;--muted:#9aa8bd;--dim:#6b7a90;--accent:#5fd3b2;--accent2:#7fa8ff;--warn:#ff9470;--good:#a8dd87;
+  --display:"Archivo","Helvetica Neue",Arial,sans-serif;--body:"IBM Plex Sans",ui-sans-serif,system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;--max:1140px;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);font-size:15.5px;line-height:1.65;font-variant-numeric:tabular-nums;background-image:radial-gradient(ellipse 70% 50% at 82% -8%,#16304a 0%,transparent 62%);background-repeat:no-repeat;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--display);margin:0;letter-spacing:-0.03em;text-wrap:balance}
+p{margin:0 0 1em}
+.wrap{width:min(var(--max),calc(100% - 44px));margin:0 auto}
+.btn{padding:11px 18px;border-radius:8px;font-size:14px;font-weight:500;border:1px solid var(--line);display:inline-flex;gap:8px;align-items:center;min-height:44px;transition:transform .15s ease,border-color .15s ease}
+.btn:hover{transform:translateY(-2px);border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#06231c}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:9;background:#090d15e6;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff10}
+.navin{height:66px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-family:var(--display);font-weight:800;font-size:16px}
+.brand span{color:var(--accent)}
+.links{display:flex;gap:22px;font-size:13.5px;color:var(--muted);align-items:center}
+.links a:hover{color:var(--text)}
+.links .btn{min-height:38px;padding:7px 14px;color:var(--text)}
+.brand,.links a{white-space:nowrap}
+@media (max-width:960px){.links a.opt{display:none}}
+@media (max-width:600px){.links a:not(.btn){display:none}}
+</style>
+<header class="nav"><div class="wrap navin">
+  <a class="brand" href="#top">Huynh Tri Luan<span>.</span></a>
+  <nav class="links">
+    <a class="opt" href="#about">About</a><a class="opt" href="#journey">Journey</a><a href="#cases">Case studies</a><a class="opt" href="#demo">Live demo</a><a class="opt" href="#method">How I work</a>
+    <a class="btn" href="#contact">Let's connect</a>
+  </nav>
+</div></header>
+
+<main id="top">
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:56px;align-items:center;padding:76px 0 40px}
+.role{font-size:15px;color:var(--accent);font-weight:500}
+.hero h1{font-size:clamp(42px,6vw,64px);line-height:1.02;margin:12px 0 22px;font-weight:800}
+.lead{color:#bccadc;font-size:17.5px;line-height:1.7;max-width:56ch}
+.lead b{color:var(--text);font-weight:600}
+.actions{display:flex;gap:11px;margin-top:28px;flex-wrap:wrap}
+.hstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:40px;max-width:620px}
+.hstats div{border-top:2px solid var(--accent);padding-top:12px}
+.hstats strong{display:block;font-family:var(--display);font-size:clamp(26px,3vw,34px);font-weight:700;letter-spacing:-0.04em;line-height:1.1}
+.hstats span{font-size:13.5px;color:var(--muted);line-height:1.45;display:block;margin-top:4px}
+.portrait{aspect-ratio:4/5;border-radius:20px;border:1px solid #2b3a52;background:radial-gradient(circle at 30% 20%,#1f3a5c,#0e1626 70%);display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 22px 60px #0006}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.portrait .tagbox{position:absolute;left:16px;right:16px;bottom:16px;padding:14px 16px;border-radius:12px;background:#0b1220e6;border:1px solid #2b3a52;font-size:13.5px;color:var(--muted);line-height:1.5}
+.portrait .tagbox b{display:block;color:var(--text);font-size:14.5px}
+.marquee{overflow:hidden;border-block:1px solid #ffffff10;padding:14px 0;margin-top:20px;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.track{display:flex;gap:10px;width:max-content;animation:scroll 40s linear infinite}
+.track span{font-family:var(--mono);font-size:12.5px;color:#b9c6da;border:1px solid #27344a;background:#111a2a;border-radius:99px;padding:6px 12px;white-space:nowrap}
+@keyframes scroll{to{transform:translateX(-50%)}}
+@media (max-width:860px){.hero{grid-template-columns:minmax(0,1fr);padding-top:44px}.portrait{max-width:340px;aspect-ratio:1/1}}
+@media (max-width:520px){.hstats{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="wrap">
+<section class="hero">
+  <div>
+    <div class="role">Data Analyst · E-commerce &amp; Product Analytics</div>
+    <h1>Huynh Tri Luan</h1>
+    <p class="lead">I help e-commerce teams see where customers drop off, why it happens, and which fix is worth doing first. Before explaining any change in a metric, <b>I make sure the metric is measuring the right thing</b> — so decisions rest on numbers that hold up.</p>
+    <div class="actions">
+      <a class="btn primary" href="#cases">View case studies →</a>
+      <a class="btn" href="#contact">Let's connect</a>
+    </div>
+    <div class="hstats">
+      <div><strong>3+ yrs</strong><span>in data &amp; BI analytics</span></div>
+      <div><strong>6 yrs</strong><span>in engineering &amp; quality control before data</span></div>
+      <div><strong>~80</strong><span>governed metric definitions built for an AI analytics agent</span></div>
+    </div>
+  </div>
+  <div class="portrait">
+    <img src="portrait.jpg" alt="Portrait of Huynh Tri Luan" width="900" height="900">
+    <div class="tagbox"><b>Data Analyst at BIDU</b>Fashion &amp; cosmetics e-commerce marketplace · Da Nang, Vietnam</div>
+  </div>
+</section>
+</div>
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>SQL</span><span>BigQuery</span><span>Python</span><span>Power BI</span><span>DAX</span><span>GA4</span><span>Firebase</span><span>dbt</span><span>Funnel analysis</span><span>Cohort &amp; retention</span><span>A/B test design</span><span>Time-series impact analysis</span><span>Unit economics</span><span>KPI governance</span><span>LLM agents</span>
+  <span>SQL</span><span>BigQuery</span><span>Python</span><span>Power BI</span><span>DAX</span><span>GA4</span><span>Firebase</span><span>dbt</span><span>Funnel analysis</span><span>Cohort &amp; retention</span><span>A/B test design</span><span>Time-series impact analysis</span><span>Unit economics</span><span>KPI governance</span><span>LLM agents</span>
+</div></div>
+
+<div class="wrap">
+
+<style>
+section.blk{padding:72px 0;border-top:1px solid #ffffff0d}
+.kicker{font-size:13.5px;color:var(--accent);font-weight:500}
+.sechead{display:flex;align-items:flex-end;justify-content:space-between;gap:26px;margin-bottom:32px;flex-wrap:wrap}
+.sechead h2{font-size:clamp(26px,3.2vw,36px);margin-top:8px;font-weight:700}
+.sechead > p{max-width:48ch;color:var(--muted);margin:0;font-size:14.5px}
+.about{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:44px}
+.about p{color:#bccadc;font-size:16px}
+.quick{display:grid;gap:10px;align-content:start}
+.quick div{padding:16px 18px;background:var(--panel);border:1px solid var(--line);border-radius:10px}
+.quick b{display:block;font-size:13px;color:var(--dim);font-weight:500;margin-bottom:2px}
+@media (max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="blk" id="about">
+  <div class="sechead"><div><div class="kicker">About</div><h2>From engineering to analytics.</h2></div></div>
+  <div class="about">
+    <div>
+      <p>I'm a Data Analyst working in e-commerce. Day to day I connect warehouse and tracking data to the decisions people are about to make: which step of the funnel to fix, which platform deserves investment, and whether a promotion or a redesign actually paid off.</p>
+      <p>I came to data from engineering. I trained in petroleum engineering and spent several years in aerospace manufacturing quality control, where finding the root cause of a defect — not just reporting it — was the job. That habit shapes how I analyse: separate a real change from a measurement problem, quantify what drives it, and be clear about what the data can and cannot prove.</p>
+      <p>Lately I've been building AI-assisted analytics workflows, where an LLM agent investigates KPI questions while following governed metric definitions.</p>
+    </div>
+    <div class="quick">
+      <div><b>Currently</b>Data Analyst, BIDU — fashion &amp; cosmetics marketplace</div>
+      <div><b>Focus areas</b>Funnel &amp; conversion · product analytics · unit economics · experimentation</div>
+      <div><b>Education</b>B.Eng. Petroleum Engineering, PetroVietnam University</div>
+      <div><b>Based in</b>Da Nang, Vietnam · open to Data Analyst roles</div>
+    </div>
+  </div>
+</section>
+
+<style>
+.tl{position:relative;display:grid;gap:14px;padding-left:28px}
+.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--accent),#243044)}
+.ent{position:relative;padding:22px 24px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.ent::before{content:"";position:absolute;left:-27px;top:26px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+.ent.now::before{background:var(--accent)}
+.meta{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:13px;color:var(--dim)}
+.now-b{font-size:11.5px;font-weight:600;color:#06231c;background:var(--accent);border-radius:99px;padding:1px 9px}
+.ent h3{font-size:18px;margin:6px 0 2px;font-weight:700;letter-spacing:-0.01em}
+.org{color:var(--accent2);font-size:14.5px;margin-bottom:8px}
+.ent p{color:var(--muted);font-size:14.5px;margin:0}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.chips span{font-size:12px;padding:3px 9px;background:#1b2637;border:1px solid #27344a;border-radius:6px;color:#cbd7ea}
+</style>
+<section class="blk" id="journey">
+  <div class="sechead"><div><div class="kicker">Journey</div><h2>Where I've worked.</h2></div><p>From project engineering and quality control to product and business analytics.</p></div>
+  <div class="tl">
+    <div class="ent now"><div class="meta"><span>Feb 2026 – Present</span><span>·</span><span>Vietnam</span><span class="now-b">NOW</span></div>
+      <h3>Data Analyst</h3><div class="org">BIDU · E-commerce platform</div>
+      <p>Funnel and conversion analysis from discovery to checkout; GA4/Firebase tracking specifications; KPI definitions and metric documentation in BigQuery; commercial analysis of COGS, margin and pricing; AI-assisted workflows for KPI investigation.</p>
+      <div class="chips"><span>BigQuery</span><span>SQL</span><span>GA4 / Firebase</span><span>Power BI</span><span>Python</span><span>LLM agents</span></div></div>
+    <div class="ent"><div class="meta"><span>Jun 2023 – Jan 2026</span><span>·</span><span>Thailand · Remote</span></div>
+      <h3>MIS Data Analyst</h3><div class="org">Gear Inc</div>
+      <p>Built and maintained Power BI dashboards, scorecards and management reports; monitored operational KPIs and investigated data discrepancies; produced FTE reports for billing, workforce management and resource allocation.</p>
+      <div class="chips"><span>Power BI</span><span>DAX</span><span>Power Query</span><span>SQL</span><span>Excel</span></div></div>
+    <div class="ent"><div class="meta"><span>Oct 2019 – Jun 2023</span><span>·</span><span>Da Nang, Vietnam</span></div>
+      <h3>Assembly Quality Control Engineer · Assembly Inspector</h3><div class="org">Universal Alloy Corporation Vietnam</div>
+      <p>Defined key characteristics and inspection plans for assembled aerospace parts; led quality investigations with corrective and preventive actions alongside production teams.</p>
+      <div class="chips"><span>Root-cause analysis</span><span>CAPA</span><span>Inspection planning</span></div></div>
+    <div class="ent"><div class="meta"><span>Oct 2017 – Oct 2019</span><span>·</span><span>Vietnam &amp; overseas</span></div>
+      <h3>Project Engineer</h3><div class="org">Star Global Expert Solutions</div>
+      <p>Project coordination and technical implementation, including international training and overseas project work.</p>
+      <div class="chips"><span>Project coordination</span><span>Technical implementation</span></div></div>
+  </div>
+</section>
+
+<style>
+.note{color:var(--muted);font-size:14px;border-left:2px solid var(--accent);padding-left:12px;margin:-12px 0 14px;max-width:80ch}
+.legendbox{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 0 26px}
+.legendbox div{display:grid;gap:6px;justify-items:start;padding:12px 14px;border:1px solid #1e2a3c;border-radius:10px;font-size:13px;color:var(--muted);line-height:1.45}
+@media (max-width:860px){.legendbox{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.legendbox{grid-template-columns:minmax(0,1fr)}}
+.cases{display:grid;gap:14px}
+.case{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.case summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:3.2em minmax(0,1fr) auto;gap:16px;align-items:center;padding:22px 24px}
+.case summary::-webkit-details-marker{display:none}
+.case summary:hover{background:#141d2e}
+.cn{font-family:var(--display);font-size:28px;font-weight:800;color:#2f4a6d;letter-spacing:-0.04em}
+.case[open] .cn{color:var(--accent)}
+.cat{font-size:12.5px;color:var(--dim)}
+.case h3{font-size:20px;font-weight:700;margin:2px 0}
+.sub{color:var(--muted);font-size:14.5px}
+.st{font-size:12px;padding:3px 10px;border-radius:99px;white-space:nowrap;border:1px solid}
+.st.g{color:var(--accent);border-color:#2a4a44;background:#11241f}.st.y{color:#f4c96b;border-color:#4d4126;background:#26200f}
+.plus{display:inline-block;width:22px;text-align:center;color:var(--muted);transition:transform .2s;margin-left:8px}
+.case[open] .plus{transform:rotate(45deg)}
+.cbody{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-top:1px solid var(--line)}
+.vis{padding:24px;background:linear-gradient(150deg,#15243a,#0f1826);border-right:1px solid var(--line);display:flex;flex-direction:column;gap:26px}
+.vlabel{font-size:13px;color:var(--muted);margin-bottom:10px}
+.txt{padding:24px}
+.txt h4{font-family:var(--display);font-size:14px;font-weight:700;color:var(--accent);margin:0 0 6px;letter-spacing:-0.01em}
+.txt h4:not(:first-child){margin-top:18px}
+.txt ul{padding-left:0;margin:0;list-style:none}
+.txt li{position:relative;padding-left:16px;margin:6px 0;color:#c3d0e2;font-size:14.5px;line-height:1.58}
+.txt li::before{content:"";position:absolute;left:0;top:10px;width:7px;height:2px;background:var(--accent)}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:18px}
+.tag{border:1px solid #2d3d55;color:#a7b8d1;padding:3px 9px;border-radius:5px;font-family:var(--mono);font-size:11.5px}
+.legend{display:flex;gap:15px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin-bottom:8px}
+.legend i{display:inline-block;width:15px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.lg-a{background:var(--accent)}.lg-b{background:var(--warn)}
+svg{display:block;width:100%;height:auto;overflow:visible}
+.ax{fill:var(--dim);font-family:"IBM Plex Mono",monospace;font-size:9.5px}
+.axv{fill:var(--text);font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:500}
+.gl{stroke:#1e2a3c;stroke-width:1}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.stat{padding:12px;border:1px solid #22304a;border-radius:10px;background:#0f1828}
+.stat strong{display:block;font-family:var(--display);font-size:24px;font-weight:700;letter-spacing:-0.04em;line-height:1.1}
+.stat span{font-size:12px;color:var(--muted);line-height:1.4;display:block;margin-top:4px}
+.kt{width:100%;border-collapse:collapse;font-size:13.5px}
+.kt th{font-size:12px;font-weight:500;color:var(--dim);text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}
+.kt td{padding:9px 8px;border-bottom:1px solid #1c2638;color:#c9d6e8;vertical-align:top}
+.kt td:first-child{min-width:7.5em}
+.kt td.n{text-align:right;white-space:nowrap;font-family:var(--mono);font-size:12.5px}
+.kt th:nth-child(2),.kt th:nth-child(3){text-align:right}
+.v{font-size:12px;padding:2px 8px;border-radius:99px;white-space:nowrap}
+.v.good{background:#15301f;color:var(--good)}.v.bad{background:#341a14;color:var(--warn)}.v.warn{background:#2e2716;color:#f4c96b}
+.flow{display:flex;flex-direction:column;gap:4px;max-width:320px;margin:0 auto;width:100%}
+.flow .node{padding:12px;border:1px solid #38506f;border-radius:8px;background:#17283f;font-size:13px;text-align:center;color:#d0dcee}
+.flow .arr{color:var(--accent);text-align:center;line-height:1.2}
+@media (max-width:900px){.cbody{grid-template-columns:minmax(0,1fr)}.vis{border-right:0;border-bottom:1px solid var(--line)}}
+@media (max-width:600px){.case summary{grid-template-columns:minmax(0,1fr) auto;padding:18px}.cn{display:none}.stats{grid-template-columns:minmax(0,1fr)}.kt thead{display:none}.kt tr{display:grid;padding:8px 0;border-bottom:1px solid #1c2638}.kt td{border:0;padding:2px 0;text-align:left!important;white-space:normal!important}}
+</style>
+<section class="blk" id="cases">
+  <div class="sechead"><div><div class="kicker">Case studies</div><h2>Problems I've worked on.</h2></div><p>Open a case to see the problem, what I did and why it mattered.</p></div>
+  <p class="note">Company figures are confidential, so the numbers below come from simulated data modelled on the real projects. The problems, methods and outcomes reflect the actual work.</p>
+  <div class="legendbox">
+    <div><span class="st g">Confirmed</span><span>The data proves the finding.</span></div>
+    <div><span class="st y">Observational</span><span>A before/after read: shows direction, cannot prove cause.</span></div>
+    <div><span class="st y">Test designed</span><span>Data can't answer it yet; an experiment is designed to.</span></div>
+    <div><span class="st g">Building</span><span>Work in progress.</span></div>
+  </div>
+  <div class="cases">
+
+    <details class="case" open>
+      <summary><span class="cn">01</span><div><div class="cat">Funnel &amp; conversion</div><h3>Finding where conversion was really lost</h3><div class="sub">A −58% conversion drop — and how much of it was real.</div></div><span><span class="st g">Confirmed</span><span class="plus">+</span></span></summary>
+      <div class="cbody">
+        <div class="vis">
+          <div><div class="vlabel">Conversion rate by month — as reported vs. like-for-like</div>
+            <div class="legend"><span><i class="lg-b"></i>As reported (all platforms)</span><span><i class="lg-a"></i>App only (same platforms as last year)</span></div>
+            <svg viewBox="0 0 490 178" role="img" aria-label="Monthly conversion, June 2025 to November 2026. Reported conversion falls from 3.81% in November 2025 to 1.58% in November 2026 after web tracking goes live in March 2026. App-only conversion falls less, to 2.49%.">
+<line class="gl" x1="10" y1="150.0" x2="450" y2="150.0"></line><text class="ax" x="455" y="153.0">0%</text><line class="gl" x1="10" y1="119.8" x2="450" y2="119.8" stroke-dasharray="2 5"></line><text class="ax" x="455" y="122.8">1%</text><line class="gl" x1="10" y1="89.6" x2="450" y2="89.6" stroke-dasharray="2 5"></line><text class="ax" x="455" y="92.6">2%</text><line class="gl" x1="10" y1="59.3" x2="450" y2="59.3" stroke-dasharray="2 5"></line><text class="ax" x="455" y="62.3">3%</text><line class="gl" x1="10" y1="29.1" x2="450" y2="29.1" stroke-dasharray="2 5"></line><text class="ax" x="455" y="32.1">4%</text>
+<line x1="242.9" y1="14" x2="242.9" y2="150" stroke="#ff9470" stroke-dasharray="3 3" opacity=".6"></line>
+<text class="ax" x="248.9" y="22" fill="#ff9470">← Web tracking goes live</text>
+<polyline fill="none" stroke="#5fd3b2" stroke-width="2.2" stroke-linejoin="round" points="10.0,72.2 35.9,65.8 61.8,59.8 87.6,55.8 113.5,51.7 139.4,34.8 165.3,47.1 191.2,48.1 217.1,58.1 242.9,56.7 268.8,63.9 294.7,57.8 320.6,63.1 346.5,73.5 372.4,76.6 398.2,85.1 424.1,80.4 450.0,74.7"></polyline>
+<polyline fill="none" stroke="#ff9470" stroke-width="2.2" stroke-linejoin="round" points="10.0,72.2 35.9,65.8 61.8,59.8 87.6,55.8 113.5,51.7 139.4,34.8 165.3,47.1 191.2,48.1 217.1,58.1 242.9,60.0 268.8,87.7 294.7,95.2 320.6,98.7 346.5,101.7 372.4,104.1 398.2,109.8 424.1,107.5 450.0,102.1"></polyline>
+<circle cx="139.4" cy="34.8" r="3" fill="#e9eef7"></circle>
+<text class="axv" x="139.4" y="26.8" text-anchor="middle">3.81%</text>
+<circle cx="450" cy="74.7" r="3" fill="#5fd3b2"></circle>
+<circle cx="450" cy="102.1" r="3" fill="#ff9470"></circle>
+<text class="axv" x="444" y="67.7" text-anchor="end" fill="#5fd3b2">2.49%</text>
+<text class="axv" x="444" y="117.1" text-anchor="end" fill="#ff9470">1.58%</text>
+<text class="ax" x="10" y="167">Jun 25</text>
+<text class="ax" x="139.4" y="167" text-anchor="middle">Nov 25</text>
+<text class="ax" x="242.9" y="167" text-anchor="middle">Mar 26</text>
+<text class="ax" x="450" y="167" text-anchor="end">Nov 26</text>
+</svg></div>
+          <div><div class="vlabel">Conversion by platform, Jun – Nov 2026</div><svg viewBox="0 0 440 128" role="img" aria-label="Conversion rate by platform."><text class="axv" x="0" y="20">iOS</text><text class="ax" x="0" y="33">30.0% of viewers</text><rect x="108" y="6" width="290" height="20" fill="#5fd3b2" rx="2"></rect><text class="axv" x="404" y="21">2.92%</text><text class="axv" x="0" y="63">Android</text><text class="ax" x="0" y="76">21.7% of viewers</text><rect x="108" y="49" width="180" height="20" fill="#5fd3b2" rx="2"></rect><text class="axv" x="294" y="64">1.82%</text><text class="axv" x="0" y="106">Web</text><text class="ax" x="0" y="119">48.3% of viewers</text><rect x="108" y="92" width="51" height="20" fill="#ff9470" rx="2"></rect><text class="axv" x="165" y="107" fill="#ff9470">0.52%</text></svg></div>
+        </div>
+        <div class="txt">
+          <h4>Problem</h4>
+          <ul><li>Conversion appeared to fall −58% year on year, and the first instinct was to redesign the product page.</li><li>No one had checked whether the metric itself had changed.</li></ul>
+          <h4>What I did</h4>
+          <ul><li>Rebuilt the funnel from event data, counting each step once per session so months stay comparable.</li><li>Separated the effect of web tracking going live in March 2026 from real changes in customer behaviour.</li><li>Broke the real decline down by funnel step.</li></ul>
+          <h4>What I found</h4>
+          <div class="stats">
+            <div class="stat"><strong>41%</strong><span>of the drop came from a tracking change, not customers</span></div>
+            <div class="stat"><strong>85%</strong><span>of the real decline sat in cart → checkout</span></div>
+            <div class="stat"><strong>5.7×</strong><span>higher conversion on iOS than web</span></div>
+          </div>
+          <ul style="margin-top:10px"><li>Cart → checkout fell from 50.2% to 35.0%, starting the month an extra payment-verification step was released.</li><li>Search results get 17× the click-through of the similar-products section, yet are shown 7.5× less often.</li></ul>
+          <h4>Why it matters</h4>
+          <ul><li>Product priority moved from the product page to checkout, and web became its own growth programme instead of a "conversion problem".</li></ul>
+          <div class="tags"><span class="tag">SQL</span><span class="tag">BigQuery</span><span class="tag">GA4 / Firebase</span><span class="tag">Python</span></div>
+        </div>
+      </div>
+    </details>
+
+    <details class="case">
+      <summary><span class="cn">02</span><div><div class="cat">Product impact evaluation</div><h3>Did the app redesign actually work?</h3><div class="sub">Separating real impact from trends and sale campaigns, without a control group.</div></div><span><span class="st y">Observational</span><span class="plus">+</span></span></summary>
+      <div class="cbody">
+        <div class="vis"><div><div class="vlabel">60 days before vs. after release · 120,841 sessions</div>
+          <table class="kt"><thead><tr><th>Metric</th><th>Simple before/after</th><th>After controlling for trend &amp; sales</th><th>Conclusion</th></tr></thead><tbody><tr><td>Home click-through</td><td class="n">+60%</td><td class="n">+2.9 pts [+2.4, +3.4]</td><td><span class="v good">Real improvement</span></td></tr><tr><td>Median session time</td><td class="n">+26%</td><td class="n">+52s [+45, +58]</td><td><span class="v good">Real improvement</span></td></tr><tr><td>Feed views / session</td><td class="n">−60%</td><td class="n">-2.44 views [-2.48, -2.40]</td><td><span class="v bad">Real decline</span></td></tr><tr><td>Add-to-cart rate</td><td class="n">+17%</td><td class="n">-1.8 pts [-3.7, +0.0]</td><td><span class="v warn">No added effect</span></td></tr><tr><td>Orders / day</td><td class="n">+20%</td><td class="n">−18% [−51%, +15%]</td><td><span class="v warn">Not confirmed</span></td></tr></tbody></table></div></div>
+        <div class="txt">
+          <h4>Problem</h4>
+          <ul><li>A major app redesign shipped with no control group, and two mega-sales fell inside the measurement window.</li><li>Leadership wanted to know if it worked — and how confident we could be.</li></ul>
+          <h4>What I did</h4>
+          <ul><li>Compared 60 days before and after, then re-tested each metric with an interrupted time-series model controlling for existing trends, weekdays and sale days.</li><li>Cross-checked order volume with three further methods.</li></ul>
+          <h4>What I found</h4>
+          <ul><li>Engagement improved for real: home-page click-through and time in app rose under every check.</li><li>Add-to-cart looked up +17%, but it was already rising before launch.</li><li>Orders rose +20% on a simple comparison, but much of it came from sale campaigns; the effect on orders could not be confirmed.</li><li>An unexpected cost: product-feed views per session fell by more than half.</li></ul>
+          <h4>Why it matters</h4>
+          <ul><li>Leadership got an honest read: engagement gains confirmed, sales impact unproven. I recommended restoring a clear feed entry point and a staged, randomised rollout for the next release.</li></ul>
+          <div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">statsmodels</span><span class="tag">Time-series analysis</span></div>
+        </div>
+      </div>
+    </details>
+
+    <details class="case">
+      <summary><span class="cn">03</span><div><div class="cat">Marketplace unit economics</div><h3>Who pays for growth on a marketplace?</h3><div class="sub">Seller margins vs. platform vouchers — and how to measure voucher return.</div></div><span><span class="st y">Test designed</span><span class="plus">+</span></span></summary>
+      <div class="cbody">
+        <div class="vis"><div><div class="vlabel">Platform-funded vouchers as a share of sales value, by month</div><svg viewBox="0 0 440 128" role="img" aria-label="Platform voucher share of sales value by month, from 7.9% to 23.0%."><line class="gl" x1="10" y1="104" x2="430" y2="104"></line><rect x="12.0" y="73.7" width="18.3" height="30.3" fill="#7fa8ff" opacity="0.6" rx="1.5"></rect><text class="ax" x="21.2" y="118" text-anchor="middle">Jun 25</text><rect x="35.3" y="70.3" width="18.3" height="33.7" fill="#7fa8ff" opacity="0.6" rx="1.5"></rect><rect x="58.7" y="63.3" width="18.3" height="40.7" fill="#7fa8ff" opacity="0.6" rx="1.5"></rect><rect x="82.0" y="55.1" width="18.3" height="48.9" fill="#7fa8ff" opacity="0.6" rx="1.5"></rect><rect x="105.3" y="45.1" width="18.3" height="58.9" fill="#7fa8ff" opacity="0.6" rx="1.5"></rect><rect x="128.7" y="18.0" width="18.3" height="86.0" fill="#ff9470" opacity="1" rx="1.5"></rect><text class="axv" x="137.8" y="12.0" text-anchor="middle" fill="#ff9470">23.0%</text><text class="ax" x="137.8" y="118" text-anchor="middle">Nov 25</text><rect x="152.0" y="32.8" width="18.3" height="71.2" fill="#7fa8ff" opacity="0.6" rx="1.5"></rect><rect x="175.3" y="47.9" width="18.3" height="56.1" fill="#7fa8ff" opacity="0.6" rx="1.5"></rect><text class="ax" x="184.5" y="118" text-anchor="middle">Jan 26</text><rect x="198.7" y="67.7" width="18.3" height="36.3" fill="#7fa8ff" opacity="0.6" rx="1.5"></rect><rect x="222.0" y="71.2" width="18.3" height="32.8" fill="#7fa8ff" opacity="0.6" rx="1.5"></rect><rect x="245.3" y="74.4" width="18.3" height="29.6" fill="#5fd3b2" opacity="1" rx="1.5"></rect><text class="axv" x="254.5" y="68.4" text-anchor="middle" fill="#5fd3b2">7.9%</text><rect x="268.7" y="62.9" width="18.3" height="41.1" fill="#7fa8ff" opacity="0.6" rx="1.5"></rect><rect x="292.0" y="52.4" width="18.3" height="51.6" fill="#7fa8ff" opacity="0.6" rx="1.5"></rect><text class="ax" x="301.2" y="118" text-anchor="middle">Jun 26</text><rect x="315.3" y="35.9" width="18.3" height="68.1" fill="#7fa8ff" opacity="0.6" rx="1.5"></rect><rect x="338.7" y="58.0" width="18.3" height="46.0" fill="#7fa8ff" opacity="0.6" rx="1.5"></rect><rect x="362.0" y="66.8" width="18.3" height="37.2" fill="#7fa8ff" opacity="0.6" rx="1.5"></rect><rect x="385.3" y="55.3" width="18.3" height="48.7" fill="#7fa8ff" opacity="0.6" rx="1.5"></rect><rect x="408.7" y="25.3" width="18.3" height="78.7" fill="#7fa8ff" opacity="0.6" rx="1.5"></rect><text class="ax" x="417.8" y="118" text-anchor="middle">Nov 26</text></svg></div></div>
+        <div class="txt">
+          <h4>Problem</h4>
+          <ul><li>Order volume swings sharply month to month. Is it seller pricing or platform vouchers — and what is the return on voucher spend?</li></ul>
+          <h4>What I did</h4>
+          <ul><li>Built the full payout picture per order: shop discounts, platform vouchers, service fees, tax and affiliate costs.</li><li>Sized a controlled test to measure voucher return properly.</li></ul>
+          <h4>What I found</h4>
+          <ul><li>Sellers keep a stable 84.3%–84.8% of sales value; platform vouchers swing from 7.9% to 23.0%.</li><li>Vouchers and orders move together (correlation 0.62), but heavy-voucher months are also mega-sale months, so trends cannot measure return.</li><li>A 10% holdout would need over two years to answer; a 50/50 split designed to detect a 25% lift needs about 27 days.</li></ul>
+          <h4>Why it matters</h4>
+          <ul><li>Replaces guesswork on a large spend line with a one-month test that can actually answer the question.</li></ul>
+          <div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Power BI</span><span class="tag">Experiment design</span></div>
+        </div>
+      </div>
+    </details>
+
+    <details class="case">
+      <summary><span class="cn">04</span><div><div class="cat">AI-assisted analytics</div><h3>An AI agent that follows the company's metric definitions</h3><div class="sub">Consistent answers to KPI questions, with a human in the loop.</div></div><span><span class="st g">Building</span><span class="plus">+</span></span></summary>
+      <div class="cbody">
+        <div class="vis"><div><div class="vlabel">How the agent answers a KPI question</div>
+          <div class="flow"><div class="node">Business question</div><div class="arr">↓</div><div class="node">Approved metric definitions &amp; data caveats</div><div class="arr">↓</div><div class="node">Structured investigation · max 6 queries</div><div class="arr">↓</div><div class="node">Answer with confidence level</div><div class="arr">↓</div><div class="node">Human review of proposed corrections</div></div></div></div>
+        <div class="txt">
+          <h4>Problem</h4>
+          <ul><li>Metric definitions live in people's heads, so different teams get different answers to the same question.</li></ul>
+          <h4>What I built</h4>
+          <ul><li>A semantic layer of around 80 governed metric definitions, with data caveats and standard filters applied to every query.</li><li>A root-cause playbook: the agent tests hypotheses in order, each stating what the data should show if it were true.</li><li>A six-query limit per investigation and a review step where corrections are proposed for a human to approve, never applied automatically.</li></ul>
+          <h4>Why it matters</h4>
+          <ul><li>Faster first-pass answers that follow the same definitions as the dashboards. Next step: a test set of known questions to measure accuracy.</li></ul>
+          <div class="tags"><span class="tag">Python</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span><span class="tag">LLM agents</span></div>
+        </div>
+      </div>
+    </details>
+
+  </div>
+</section>
+
+<style>
+.demo{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}
+.dctl{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin-bottom:20px}
+.dctl label{display:grid;gap:4px;font-size:12.5px;color:var(--muted)}
+.dctl select{font:inherit;font-size:16px;color:var(--text);background:#0f1828;border:1px solid #2d3d55;border-radius:8px;padding:8px 12px;min-height:44px}
+.seg{display:flex;border:1px solid #2d3d55;border-radius:8px;overflow:hidden}
+.seg button{font:inherit;font-size:14px;background:#0f1828;color:var(--muted);border:0;border-right:1px solid #2d3d55;padding:0 14px;min-height:44px;cursor:pointer}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed=true]{background:var(--accent);color:#06231c;font-weight:600}
+.demo-tag{margin-left:auto;font-size:12px;color:#f4c96b;border:1px solid #4d4126;background:#26200f;border-radius:99px;padding:3px 10px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:20px}
+.kpi{padding:14px 16px;border:1px solid #22304a;border-radius:10px;background:#0f1828}
+.kpi span{font-size:12.5px;color:var(--muted)}
+.kpi strong{display:block;font-family:var(--display);font-size:clamp(22px,2.6vw,28px);font-weight:700;letter-spacing:-0.03em}
+.kpi em{font-style:normal;font-size:12px;color:var(--dim)}
+.dgrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px}
+.fig{position:relative;height:260px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.fun{display:grid;gap:10px}
+.frow{display:grid;grid-template-columns:8.6em minmax(0,1fr) 4.6em;gap:10px;align-items:center;font-size:13px}
+.frow .bar{height:22px;border-radius:4px;background:#1b2637;overflow:hidden}
+.frow .bar i{display:block;height:100%;background:var(--accent2)}
+.frow b{font-family:var(--mono);font-weight:500;text-align:right;font-size:12.5px}
+.step{font-size:12px;color:var(--dim);padding-left:8.6em;margin:-6px 0 0 10px}
+@media (max-width:860px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.dgrid{grid-template-columns:minmax(0,1fr)}.demo-tag{margin-left:0}}
+</style>
+<section class="blk" id="demo">
+  <div class="sechead"><div><div class="kicker">Live demo</div><h2>Funnel explorer.</h2></div><p>A working version of the kind of dashboard I build. Pick a platform and a period; every number recalculates.</p></div>
+  <div class="demo">
+    <div class="dctl">
+      <div><div style="font-size:12.5px;color:var(--muted);margin-bottom:4px">Platform</div>
+        <div class="seg" id="plat"><button type="button" data-p="all" aria-pressed="true">All</button><button type="button" data-p="ios" aria-pressed="false">iOS</button><button type="button" data-p="android" aria-pressed="false">Android</button><button type="button" data-p="web" aria-pressed="false">Web</button></div></div>
+      <label>From<select id="from"></select></label>
+      <label>To<select id="to"></select></label>
+      <span class="demo-tag">Demo · simulated data</span>
+    </div>
+    <div class="kpis" id="kpis"></div>
+    <div class="dgrid">
+      <div><div class="vlabel">Conversion rate by month</div><div class="fig"><svg id="line" role="img" aria-label="Monthly conversion rate for the selected platform and period."></svg></div></div>
+      <div><div class="vlabel">Funnel for the selected period</div><div class="fun" id="fun"></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.method{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.mstep{padding:20px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.mstep .n{font-family:var(--display);font-size:22px;font-weight:800;color:var(--accent)}
+.mstep h3{font-size:16px;margin:8px 0 6px;font-weight:700}
+.mstep p{font-size:13.5px;color:var(--muted);margin:0;line-height:1.55}
+.princ{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+.princ div{padding:16px 18px;border-left:2px solid var(--accent);background:#0f1828;border-radius:0 10px 10px 0;font-size:14px;color:#c3d0e2}
+.princ b{display:block;color:var(--text);font-family:var(--display);margin-bottom:2px}
+@media (max-width:960px){.method{grid-template-columns:repeat(2,minmax(0,1fr))}.princ{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:520px){.method{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="blk" id="method">
+  <div class="sechead"><div><div class="kicker">How I work</div><h2>From question to decision.</h2></div></div>
+  <div class="method">
+    <div class="mstep"><div class="n">1</div><h3>Define</h3><p>Name the decision, its owner and the metric that would settle it.</p></div>
+    <div class="mstep"><div class="n">2</div><h3>Validate</h3><p>Check tracking, releases and definitions before reading any movement.</p></div>
+    <div class="mstep"><div class="n">3</div><h3>Investigate</h3><p>Break the change into parts that add up, and test the main explanation against alternatives.</p></div>
+    <div class="mstep"><div class="n">4</div><h3>Recommend</h3><p>Ranked actions, the KPI to watch, and an honest line on what the data cannot prove.</p></div>
+    <div class="mstep"><div class="n">5</div><h3>Follow up</h3><p>Turn one-off analysis into a dashboard, a definition or a test so the answer lasts.</p></div>
+  </div>
+  <div class="princ">
+    <div><b>Business first</b>Start from the decision, not the chart.</div>
+    <div><b>Show the base</b>Every rate comes with its denominator; small samples are called small.</div>
+    <div><b>Honest about evidence</b>Confirmed, correlated or unproven — always said out loud.</div>
+  </div>
+</section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.skill{padding:20px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.skill h3{font-size:15px;margin:0 0 4px;font-weight:600;letter-spacing:-0.01em}
+@media (max-width:860px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.skills{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="blk" id="toolkit">
+  <div class="sechead"><div><div class="kicker">Toolkit</div><h2>Tools &amp; capabilities.</h2></div><p>Listed only where I can walk through real work in an interview.</p></div>
+  <div class="skills">
+    <div class="skill"><h3>Data &amp; SQL</h3><div class="chips"><span>SQL</span><span>BigQuery</span><span>PostgreSQL</span><span>dbt</span><span>Data modelling</span></div></div>
+    <div class="skill"><h3>BI &amp; reporting</h3><div class="chips"><span>Power BI</span><span>DAX</span><span>Power Query</span><span>Excel</span><span>Google Sheets</span></div></div>
+    <div class="skill"><h3>Programming</h3><div class="chips"><span>Python</span><span>pandas</span><span>NumPy</span><span>statsmodels</span></div></div>
+    <div class="skill"><h3>Product analytics</h3><div class="chips"><span>GA4</span><span>Firebase</span><span>Funnel analysis</span><span>Cohorts &amp; retention</span><span>Tracking specs</span></div></div>
+    <div class="skill"><h3>Business analytics</h3><div class="chips"><span>Unit economics</span><span>COGS &amp; margin</span><span>Pricing</span><span>Promotions</span><span>KPI frameworks</span></div></div>
+    <div class="skill"><h3>Experimentation &amp; AI</h3><div class="chips"><span>A/B test design</span><span>Sample sizing</span><span>Time-series impact</span><span>LLM agents</span></div></div>
+  </div>
+</section>
+
+<style>
+.contact{padding:40px;border:1px solid #2d3f59;background:linear-gradient(125deg,#16263e,#101827);border-radius:16px}
+.contact h2{font-size:clamp(26px,3vw,34px);margin:8px 0 8px;font-weight:700}
+.contact > p{color:var(--muted);margin:0 0 24px}
+.ctiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:720px}
+.ctile{display:block;padding:18px 20px;border:1px solid #2d3f59;border-radius:12px;background:#0f1828;transition:border-color .15s ease,transform .15s ease}
+.ctile:hover{border-color:var(--accent);transform:translateY(-2px)}
+.ctile b{display:block;font-size:13px;color:var(--dim);font-weight:500}
+.ctile span{font-size:15.5px;color:var(--text);overflow-wrap:anywhere}
+footer{padding:26px 0 40px;color:var(--dim);font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid #ffffff0d;margin-top:72px}
+@media (max-width:560px){.ctiles{grid-template-columns:minmax(0,1fr)}.contact{padding:24px}.wrap{width:calc(100% - 28px)}section.blk{padding:52px 0}}
+</style>
+<section id="contact" style="padding-top:20px">
+  <div class="contact">
+    <div class="kicker">Contact</div>
+    <h2>Let's connect.</h2>
+    <p>Open to Data Analyst roles in e-commerce, product analytics and business intelligence.</p>
+    <div class="ctiles">
+      <a class="ctile" href="https://www.linkedin.com/in/luan-huynh-73b860167/"><b>LinkedIn</b><span>Luan Huynh →</span></a>
+      <a class="ctile" href="mailto:luanht1994@gmail.com"><b>Email</b><span>luanht1994@gmail.com</span></a>
+    </div>
+  </div>
+</section>
+
+<footer><span>© 2026 Huynh Tri Luan · Data Analyst</span><span>Da Nang, Vietnam</span></footer>
+</div>
+</main>
+
+<script>
+{
+  const D = [{"month":"2025-06","platform":"android","viewers":8253,"carts":578,"checkouts":284,"purchases":160},{"month":"2025-06","platform":"ios","viewers":11321,"carts":1135,"checkouts":547,"purchases":344},{"month":"2025-07","platform":"android","viewers":8475,"carts":690,"checkouts":341,"purchases":174},{"month":"2025-07","platform":"ios","viewers":11623,"carts":1237,"checkouts":631,"purchases":386},{"month":"2025-08","platform":"android","viewers":8710,"carts":704,"checkouts":358,"purchases":201},{"month":"2025-08","platform":"ios","viewers":11941,"carts":1268,"checkouts":626,"purchases":415},{"month":"2025-09","platform":"android","viewers":8320,"carts":716,"checkouts":359,"purchases":200},{"month":"2025-09","platform":"ios","viewers":11796,"carts":1369,"checkouts":645,"purchases":427},{"month":"2025-10","platform":"android","viewers":8782,"carts":793,"checkouts":379,"purchases":211},{"month":"2025-10","platform":"ios","viewers":12245,"carts":1496,"checkouts":757,"purchases":473},{"month":"2025-11","platform":"android","viewers":9084,"carts":890,"checkouts":463,"purchases":268},{"month":"2025-11","platform":"ios","viewers":12304,"carts":1802,"checkouts":888,"purchases":547},{"month":"2025-12","platform":"android","viewers":9140,"carts":865,"checkouts":409,"purchases":228},{"month":"2025-12","platform":"ios","viewers":12452,"carts":1681,"checkouts":809,"purchases":507},{"month":"2026-01","platform":"android","viewers":9243,"carts":867,"checkouts":431,"purchases":241},{"month":"2026-01","platform":"ios","viewers":12740,"carts":1618,"checkouts":823,"purchases":500},{"month":"2026-02","platform":"android","viewers":8372,"carts":737,"checkouts":367,"purchases":205},{"month":"2026-02","platform":"ios","viewers":11614,"carts":1324,"checkouts":647,"purchases":403},{"month":"2026-03","platform":"android","viewers":9261,"carts":741,"checkouts":377,"purchases":205},{"month":"2026-03","platform":"ios","viewers":12928,"carts":1461,"checkouts":745,"purchases":480},{"month":"2026-03","platform":"web","viewers":1070,"carts":29,"checkouts":12,"purchases":8},{"month":"2026-04","platform":"android","viewers":9076,"carts":772,"checkouts":378,"purchases":197},{"month":"2026-04","platform":"ios","viewers":12719,"carts":1404,"checkouts":684,"purchases":424},{"month":"2026-04","platform":"web","viewers":10590,"carts":275,"checkouts":106,"purchases":47},{"month":"2026-05","platform":"android","viewers":9527,"carts":807,"checkouts":420,"purchases":226},{"month":"2026-05","platform":"ios","viewers":13157,"carts":1583,"checkouts":753,"purchases":466},{"month":"2026-05","platform":"web","viewers":21988,"carts":614,"checkouts":267,"purchases":118},{"month":"2026-06","platform":"android","viewers":9272,"carts":827,"checkouts":375,"purchases":196},{"month":"2026-06","platform":"ios","viewers":12944,"carts":1612,"checkouts":680,"purchases":443},{"month":"2026-06","platform":"web","viewers":21438,"carts":636,"checkouts":250,"purchases":102},{"month":"2026-07","platform":"android","viewers":9682,"carts":902,"checkouts":321,"purchases":176},{"month":"2026-07","platform":"ios","viewers":13422,"carts":1745,"checkouts":662,"purchases":409},{"month":"2026-07","platform":"web","viewers":21795,"carts":707,"checkouts":287,"purchases":132},{"month":"2026-08","platform":"android","viewers":9955,"carts":879,"checkouts":303,"purchases":175},{"month":"2026-08","platform":"ios","viewers":13548,"carts":1619,"checkouts":610,"purchases":396},{"month":"2026-08","platform":"web","viewers":22083,"carts":668,"checkouts":264,"purchases":122},{"month":"2026-09","platform":"android","viewers":9701,"carts":784,"checkouts":290,"purchases":153},{"month":"2026-09","platform":"ios","viewers":13290,"carts":1512,"checkouts":530,"purchases":341},{"month":"2026-09","platform":"web","viewers":21264,"carts":600,"checkouts":236,"purchases":94},{"month":"2026-10","platform":"android","viewers":10062,"carts":896,"checkouts":315,"purchases":176},{"month":"2026-10","platform":"ios","viewers":13911,"carts":1677,"checkouts":610,"purchases":376},{"month":"2026-10","platform":"web","viewers":22287,"carts":596,"checkouts":248,"purchases":99},{"month":"2026-11","platform":"android","viewers":10265,"carts":1021,"checkouts":347,"purchases":196},{"month":"2026-11","platform":"ios","viewers":14389,"carts":1912,"checkouts":680,"purchases":418},{"month":"2026-11","platform":"web","viewers":22125,"carts":734,"checkouts":301,"purchases":127}];
+  const months = [...new Set(D.map(r => r.month))];
+  const MN = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const lab = m => MN[+m.slice(5) - 1] + ' ' + m.slice(2, 4);
+  const from = document.getElementById('from'), to = document.getElementById('to');
+  months.forEach((m, i) => { from.add(new Option(lab(m), i)); to.add(new Option(lab(m), i)); });
+  from.value = months.indexOf('2026-06'); to.value = months.length - 1;
+  let plat = 'all';
+  const fmt = n => n.toLocaleString('en-US');
+  const pc = (a, b, d) => b ? (a / b * 100).toFixed(d === undefined ? 1 : d) + '%' : '—';
+  const sum = (rows, k) => rows.reduce((s, r) => s + r[k], 0);
+  const pick = m => D.filter(r => r.month === m && (plat === 'all' || r.platform === plat));
+  const svg = document.getElementById('line');
+
+  function render() {
+    let a = +from.value, b = +to.value;
+    if (a > b) { const t = a; a = b; b = t; }
+    const sel = months.slice(a, b + 1);
+    const rows = sel.flatMap(pick);
+    const v = sum(rows, 'viewers'), c = sum(rows, 'carts'), k = sum(rows, 'checkouts'), p = sum(rows, 'purchases');
+    document.getElementById('kpis').innerHTML =
+      '<div class="kpi"><span>Product viewers</span><strong>' + fmt(v) + '</strong><em>sessions</em></div>' +
+      '<div class="kpi"><span>Add-to-cart rate</span><strong>' + pc(c, v) + '</strong><em>of viewers</em></div>' +
+      '<div class="kpi"><span>Checkout rate</span><strong>' + pc(k, c) + '</strong><em>of carts</em></div>' +
+      '<div class="kpi"><span>Conversion</span><strong>' + pc(p, v, 2) + '</strong><em>purchases ÷ viewers</em></div>';
+    const steps = [['Viewed product', v], ['Added to cart', c], ['Began checkout', k], ['Purchased', p]];
+    document.getElementById('fun').innerHTML = steps.map((s, i) =>
+      '<div class="frow"><span>' + s[0] + '</span><div class="bar"><i style="width:' + (v ? s[1] / v * 100 : 0).toFixed(2) + '%"></i></div><b>' + fmt(s[1]) + '</b></div>' +
+      (i < 3 ? '<div class="step">↓ ' + pc(steps[i + 1][1], s[1]) + ' continue</div>' : '')).join('');
+    drawLine(sel);
+  }
+
+  function drawLine(sel) {
+    const W = svg.clientWidth, H = svg.clientHeight;
+    if (!W || !H) return;
+    const pts = sel.map(m => { const r = pick(m); const vv = sum(r, 'viewers'); return vv ? sum(r, 'purchases') / vv : null; });
+    const vals = pts.filter(x => x !== null);
+    if (!vals.length) { svg.innerHTML = '<text class="ax" x="10" y="20">No tracked data for this platform in the selected period.</text>'; return; }
+    const L = 10, R = 44, T = 18, B = 26;
+    const max = Math.max(...vals) * 1.15;
+    const X = i => L + (sel.length === 1 ? (W - L - R) / 2 : i * (W - L - R) / (sel.length - 1));
+    const Y = val => T + (1 - val / max) * (H - T - B);
+    let g = '';
+    [0, .5, 1].forEach(f => { const yv = max * f; g += '<line class="gl" x1="' + L + '" x2="' + (W - R) + '" y1="' + Y(yv) + '" y2="' + Y(yv) + '"></line><text class="ax" x="' + (W - R + 6) + '" y="' + (Y(yv) + 3) + '">' + (yv * 100).toFixed(1) + '%</text>'; });
+    let d = '', started = false;
+    pts.forEach((val, i) => { if (val === null) { started = false; return; } d += (started ? 'L' : 'M') + X(i).toFixed(1) + ',' + Y(val).toFixed(1); started = true; });
+    const every = Math.ceil(sel.length / (W < 420 ? 4 : 7));
+    const ticks = sel.map((m, i) => (i % every === 0 || i === sel.length - 1) ? '<text class="ax" text-anchor="middle" x="' + X(i) + '" y="' + (H - 6) + '">' + lab(m) + '</text>' : '').join('');
+    const dots = pts.map((val, i) => val === null ? '' : '<circle cx="' + X(i) + '" cy="' + Y(val) + '" r="3" fill="#5fd3b2"><title>' + lab(sel[i]) + ': ' + (val * 100).toFixed(2) + '%</title></circle>').join('');
+    svg.innerHTML = g + '<path d="' + d + '" fill="none" stroke="#5fd3b2" stroke-width="2.2" stroke-linejoin="round"></path>' + dots + ticks;
+  }
+
+  document.getElementById('plat').addEventListener('click', e => {
+    const btn = e.target.closest('button'); if (!btn) return;
+    plat = btn.dataset.p;
+    document.querySelectorAll('#plat button').forEach(x => x.setAttribute('aria-pressed', x === btn));
+    render();
+  });
+  from.addEventListener('change', render); to.addEventListener('change', render);
+  const ro = new ResizeObserver(() => render()); ro.observe(svg);
+  render();
+}
+</script>
+</body>
+</html>
